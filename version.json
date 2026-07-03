@@ -1,0 +1,7 @@
+{
+  "version": "1.0.1",
+  "downloads": {
+    "windows": "https://raw.githubusercontent.com/galleri5/g5-media-converter-releases/main/G5-Media-Converter-Setup.exe",
+    "macos":   "https://raw.githubusercontent.com/galleri5/g5-media-converter-releases/main/G5-Media-Converter.dmg"
+  }
+}
